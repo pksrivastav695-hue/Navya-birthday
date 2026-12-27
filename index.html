@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff3f6">
+<title>A Little Place for Navya 🌷</title>
+<style>
+:root{--pink:#d77f9f;--deep:#a95778;--ink:#654957;--muted:#927784;--line:#f0d5df;--shadow:0 16px 45px rgba(174,104,132,.12)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font-family:Georgia,"Times New Roman",serif;background:radial-gradient(circle at 8% 12%,rgba(255,214,228,.45),transparent 25rem),radial-gradient(circle at 92% 35%,rgba(255,229,213,.4),transparent 27rem),#fff9f8;line-height:1.75}
+.nav{position:sticky;top:0;z-index:10;display:flex;justify-content:center;gap:8px;padding:10px 12px;background:rgba(255,250,248,.88);backdrop-filter:blur(12px);border-bottom:1px solid rgba(240,213,223,.7);flex-wrap:wrap}
+.nav a{text-decoration:none;font:12px Arial,sans-serif;padding:8px 12px;border-radius:30px;color:#946477}.nav a:hover{background:#ffeaf0}
+.hero{min-height:88vh;display:grid;place-items:center;text-align:center;padding:80px 20px 65px;background:linear-gradient(145deg,rgba(255,225,235,.9),rgba(255,248,239,.9));position:relative;overflow:hidden}
+.hero:before,.hero:after{content:"✿";position:absolute;color:rgba(198,111,145,.18);font-size:120px}.hero:before{left:5%;top:12%;transform:rotate(-20deg)}.hero:after{right:6%;bottom:8%;transform:rotate(18deg)}
+.hero-inner{max-width:760px;position:relative;z-index:1}.flower{font-size:48px;line-height:1}.eyebrow{font:11px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:#a96d83}
+h1{font-size:clamp(43px,9vw,78px);line-height:1.04;color:var(--deep);font-weight:normal;margin:20px 0}.hero p{font-size:18px;color:#876575}.hero .sub{font:11px Arial,sans-serif;letter-spacing:2px;color:#aa7a8c;margin-top:30px}
+.btn{display:inline-block;border:0;border-radius:30px;padding:13px 23px;background:var(--pink);color:white;text-decoration:none;cursor:pointer;box-shadow:0 8px 20px rgba(215,127,159,.2);transition:.2s}.btn:hover{background:var(--deep);transform:translateY(-2px)}
+section{padding:76px 20px;scroll-margin-top:65px}.wrap{max-width:850px;margin:auto}.section-tag{text-align:center;color:#b17a8e;font:11px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase}
+h2{text-align:center;color:var(--deep);font-size:clamp(29px,5vw,42px);font-weight:normal;line-height:1.2;margin:9px 0 22px}.lead{text-align:center;max-width:650px;margin:0 auto 32px;color:var(--muted)}
+.card{background:rgba(255,255,255,.88);border:1px solid var(--line);border-radius:24px;padding:clamp(22px,5vw,36px);box-shadow:var(--shadow);margin:20px auto;max-width:720px}.card p{margin:10px 0}.center{text-align:center}.heart{color:#d78aa5;font-size:22px}
+.timeline{display:grid;gap:16px;max-width:700px;margin:32px auto}.event{display:grid;grid-template-columns:54px 1fr;gap:15px;align-items:start}
+.event-icon{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:#ffeaf0;color:#b76586;font-size:21px}.event-body{background:white;border:1px solid var(--line);border-radius:18px;padding:17px 20px}.event-body h3{margin:0 0 5px;color:#b76586;font-size:20px;font-weight:normal}.event-body p{margin:0;color:#765b68}
+.soft{background:linear-gradient(180deg,rgba(255,240,245,.55),rgba(255,249,248,.15))}.quote{font-size:21px;color:#b26583;text-align:center;font-style:italic}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:25px}.tile{background:white;border:1px solid var(--line);border-radius:18px;padding:20px;text-align:center}.tile .emoji{font-size:28px}.tile h3{font-size:18px;font-weight:normal;color:#b76586;margin:8px 0 4px}.tile p{font-size:14px;color:var(--muted);margin:0}
+.question-box{background:linear-gradient(145deg,#fff0f5,#fffaf5);border:1px solid #edcbd8}.question-box textarea{width:100%;min-height:125px;resize:vertical;border:1px solid #e8c5d2;border-radius:15px;padding:14px;background:#fffdfd;color:var(--ink);outline:none}.question-box textarea:focus{border-color:var(--pink);box-shadow:0 0 0 3px #f8dce6}.answer-note{font-size:13px;color:#9a7887}
+footer{text-align:center;padding:42px 20px;background:#ffeaf0;color:#946477}footer .big{font-size:25px;color:#bd6e8d}
+@media(max-width:560px){.nav{gap:2px}.nav a{padding:7px 9px;font-size:11px}section{padding:60px 17px}.grid{grid-template-columns:1fr}.event{grid-template-columns:42px 1fr;gap:10px}.event-icon{width:40px;height:40px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="Page navigation"><a href="#story">Our story</a><a href="#you">That's you</a><a href="#memories">Memories</a><a href="#thankyou">A little thank you</a><a href="#future">One question</a></nav>
+<header class="hero"><div class="hero-inner"><div class="flower">🌷</div><div class="eyebrow">27 December 2025 · 27 December 2026</div><h1>A Little Place<br>for Navya ♡</h1><p>Ek simple si birthday wish se shuru hui baat,<br>aur dekhte-dekhte ek saal ho gaya.</p><a class="btn" href="#story">Open your little surprise ↓</a><div class="sub">365 DAYS OF RANDOM TALKS, LAUGHTER & FRIENDSHIP</div></div></header>
+
+<section id="story"><div class="wrap"><div class="section-tag">Chapter one</div><h2>It all started with a birthday wish...</h2><p class="lead">Honestly, tab mujhe bhi nahi pata tha ki ek normal si wish se itni saari baatein shuru ho jayengi.</p>
+<div class="timeline">
+<div class="event"><div class="event-icon">🎭</div><div class="event-body"><h3>That December drama</h3><p>December mein humne ek drama play kiya tha. Tab humara kuch khaas interaction nahi tha. Bas ek hi drama ka part the, that's it.</p></div></div>
+<div class="event"><div class="event-icon">🎂</div><div class="event-body"><h3>27 December 2025</h3><p>Tumne mujhe birthday wish kiya, phir humari baat shuru hui. Aur aaj 27 December 2026 hai. Matlab officially ek saal! Haha.</p></div></div>
+<div class="event"><div class="event-icon">💬</div><div class="event-body"><h3>Random talks became a routine</h3><p>Phir pata hi nahi chala kab humari random baatein roz ki routine ban gayin. Kabhi kisi serious topic par baat hoti, kabhi bas ek doosre ki taang kheechte rehte. Dheere-dheere personal baatein bhi share karne lage. Kabhi tum mujhe motivate karti, kabhi main tumhe. Aur haan, late-night conversations bhi! Ab sochta hoon toh lagta hai, ek saal mein kitni saari chhoti-chhoti baatein jud gayin.</p></div></div>
+</div></div></section>
+
+<section id="you" class="soft"><div class="wrap"><div class="section-tag">A small appreciation post</div><h2>Okay, now let's talk about you 😭</h2><p class="lead">Navya, tumhare baare mein itna toh kehna banta hai.</p>
+<div class="card"><p>Waise Navya, tumhari ek baat achhi hai. Tum caring ho, samajhti ho, funny bhi ho aur zarurat padne par support bhi karti ho. Kabhi emotional ho jaati ho, kabhi kaafi mature baatein karti ho, aur kabhi achanak gussa bhi. Thodi naughty toh ho hi. Aur kabhi-kabhi itni silly harkatein karti ho ki lagta hai madam ki buddhi chhutti par hai. 😂</p>
+<p>Ek aur baat, tum mujhe kaafi intelligent samajhti ho. Main is compliment ko accept kar leta hoon, kyunki har roz itni achhi tareef thodi milti hai. Haha!</p>
+<p>But seriously, tum meri baatein samajhne ki koshish karti ho, meri personal baatein sunti ho aur jab zarurat hoti hai toh saath deti ho. Tum par trust kar paana aur bina zyada soche apni baat keh paana mere liye important hai. I really appreciate that.</p></div>
+<div class="grid"><div class="tile"><div class="emoji">🎓</div><h3>MIT, USA</h3><p>Big dreams. Hope you make it happen.</p></div><div class="tile"><div class="emoji">💳</div><h3>AMEX</h3><p>One day, that AMEX goal too!</p></div><div class="tile"><div class="emoji">🏏</div><h3>Cricket</h3><p>Itna interest ki commentary bhi karni hai.</p></div><div class="tile"><div class="emoji">👑</div><h3>Virat Kohli</h3><p>Favourite player. Ismein no debate, I guess. 😂</p></div></div>
+</div></section>
+
+<section id="memories"><div class="wrap"><div class="section-tag">Little things I remember</div><h2>Our random memories ♡</h2>
+<div class="card"><h3 class="center" style="color:#b76586;font-weight:normal;font-size:23px">Two friends, one match, unlimited commentary 🏏</h3><p>Yaad hai humne ek baar match ke dauraan commentary ki thi? Haha. Pata nahi hum actual commentators zyada lag rahe the ya apni hi alag commentary league chala rahe the.</p><p>Waise aisi random cheezein hi toh baad mein yaad aati hain.</p></div>
+<div class="card"><h3 class="center" style="color:#b76586;font-weight:normal;font-size:23px">The random talks</h3><p>Humari conversations ka koi fixed topic thodi hota hai. Kabhi serious baatein, kabhi faltu ki bakwaas, kabhi ek doosre ko chidhana. And somehow, baat chalti rehti hai.</p></div>
+</div></section>
+
+<section class="soft" id="thankyou"><div class="wrap"><div class="section-tag">Something I wanted to say</div><h2>You were there when I needed support. 🌷</h2>
+<div class="card">
+<p>Mujhe 2026 ki starting yaad hai, jab mujhe GBS hua tha aur main JNV se ghar aa gaya tha. Us time kaafi kuch chal raha tha, lekin humari baat hoti rehti thi. Tumne jis tarah us waqt mera support kiya, woh main bhoola nahi hoon.</p>
+<p>Shayad maine tab tumhe itna clearly nahi bataya, but tumhara message karna, meri baat sunna aur mujhe motivate karna mere liye sach mein matter karta tha. Kabhi-kabhi kisi ka bas baat kar lena bhi kaafi hota hai. So, thank you for being there.</p>
+<p>Phir beech mein woh awkward sa phase aa gaya. Tumhare bhai ko humari chats ke baare mein pata chal gaya tha. Unhone mera phone bina poochhe le liya, chats padh li aur mujhe kaha ki ab tumse baat mat karna. Uske baad main camp chala gaya, aur humari baat hona band ho gayi.</p>
+<p>Lagbhag do mahine nikal gaye. Kabhi saamne milte bhi the toh tum mud jaati thi. Mujhe samajh nahi aata tha ki kya sochun. Main yahi maan baitha tha ki shayad ab tum bhi mujhse baat nahi karna chahti. Dheere-dheere mujhe lagne laga tha ki bas, ab friendship khatam ho gayi. Honestly, bura lagta tha.</p>
+<p>Phir NCST Phase 1 exam ka din aaya aur tumhara message aa gaya. Sach kahun toh main surprise ho gaya tha, kyunki mujhe expect nahi tha ki tum pehle message karogi. Uske baad humne kaafi baat ki, misunderstandings clear hui aur tumne mujhe apni side bhi samjhayi. Achha laga ki hum phir se normally baat kar paaye.</p>
+<p class="quote">I'm glad we got to talk again. ♡</p>
+</div></div></section>
+
+<section id="future"><div class="wrap"><div class="section-tag">One honest question</div><h2>What happens after 10th?</h2><p class="lead">Ye question main tumse genuinely poochna chahta hoon. Iska answer mujhe tumse hi chahiye.</p>
+<div class="card question-box">
+<p>Ek baat hai jo main tumse poochna chahta hoon. Ab 10th khatam hone wali hai, aur kabhi-kabhi sochta hoon ki uske baad kya hoga. Agar tumne TC le li aur hum alag-alag schools mein chale gaye, toh shayad pehle ki tarah roz milna ya baat karna possible na ho.</p>
+<p>Obviously, tumhari life aage badhegi. Naye friends banenge, naye log milenge, naye experiences honge. Ho sakta hai koi aur tumhara close friend ban jaaye, ya life mein koi special person aa jaaye. Aur honestly, ismein galat kuch bhi nahi hai. Main nahi chahta ki tum apni life ke naye experiences miss karo.</p>
+<p>Bas mere dimaag mein ek chhota sa sawaal rehta hai: kya hum tab bhi touch mein rahenge? Kya alag schools mein hone ke baad bhi hum kabhi aise hi random baatein karenge, ek doosre ko chidhayenge aur apni life ki updates share karenge? Ya phir time ke saath baatein itni kam ho jayengi ki hum bas kabhi-kabhi hi baat karne wale log ban kar reh jayenge?</p>
+<p>Shayad woh do mahine wala phase hone ke baad main is baat ko lekar thoda zyada sochne laga hoon. Kabhi tumhara reply late aata hai ya baat nahi ho paati, toh dimaag apni hi stories banane lagta hai. Sochta hoon ki kahin tumhara baat karne ka mann toh nahi badal gaya, maine kuch galat toh nahi kar diya, ya phir kahin humari friendship dobara usi tarah door toh nahi ho jayegi. I know, kabhi-kabhi main overthink karta hoon.</p>
+<p>Main ye sab tumhe guilty feel karane ke liye nahi keh raha, aur na hi tumse koi promise maang raha hoon. Bas jo mere mind mein hai, woh tumse share karna chahta tha. Friendship tabhi achhi lagti hai jab dono apni marzi se usse nibhayein.</p>
+<p><strong>Toh honestly batana, Navya:</strong> tum kya sochti ho? Kya tumhe lagta hai ki 10th ke baad, chahe hum alag schools mein chale jaayein aur dono ki life mein naye log aa jaayein, humari friendship bani reh sakti hai? Main tumhari real feeling jaana chahta hoon, koi formal ya bas mujhe achha feel karane wala answer nahi.</p>
+<label for="answer" style="display:block;margin:20px 0 8px;color:#a95778">Your answer for me 💌</label>
+<textarea id="answer" placeholder="Navya, here's what I think..."></textarea>
+<p class="answer-note">Ye box sirf isi page par tumhara answer type karne ke liye hai. Isse kahin send nahi kiya jaata. Apna answer mujhe bhejna ho toh copy karke share kar dena.</p>
+<button class="btn" type="button" onclick="copyAnswer()">Copy my answer</button> <span id="copied" class="answer-note" aria-live="polite"></span>
+</div></div></section>
+
+<section><div class="wrap"><div class="section-tag">Before you go</div><h2>One last thing, Navya...</h2>
+<div class="card center">
+<p>Sochta hoon, agar 27 December 2025 ko tumne woh birthday wish nahi ki hoti, toh shayad aaj humari itni saari baatein aur memories hoti hi nahi. Ek simple si wish se shuru hua tha sab.</p>
+<p>Is ek saal mein meri baatein sunne, mujhe support aur motivate karne, meri taang kheechne aur itni saari random conversations ka part banne ke liye thank you.</p>
+<p>And honestly, tumne jo mere liye ye website banayi na, shayad hi kisi ne mujhe is tarah birthday wish kiya hoga. Ye website wali wishes main bas reels mein dekha karta tha aur sochta tha ki pata nahi kabhi mujhe bhi koi aise wish karega ya nahi. But you actually did it. Meri ye chhoti si wish poori karne ke liye a lot of thanks, Navya. I genuinely loved it. ❤️</p>
+<p>Waise meri saal ki shuruaat jis tarah hui thi, honestly kaafi boring aur kharab thi. Lekin tumne is saal ko mere liye supercalifragilisticexpialidocious bana diya. 😂 Ye word shayad thoda zyada bada hai, but this year really became so much more special because of you.</p>
+<p>Aage kya hoga, ye toh kisi ko nahi pata. Bas itni hope hai ki hum dono apne-apne dreams achieve karein aur beech mein ye friendship bhi bani rahe. Aur haan, MIT jaana hai madam, ab itna bada dream dekha hai toh uske liye mehnat bhi karni padegi. 😂</p>
+<p class="quote">Stay the same, keep dreaming big, and keep being you. ♡</p><div class="heart">🌷 ♡ 🌷</div><p><strong>Happy one year of knowing each other!</strong></p><p style="font-size:14px;color:#9a7c89">From your friend.</p>
+</div></div></section>
+<footer><div class="big">Made with care, just for Navya ♡</div><div>27.12.2025 — 27.12.2026</div><div style="font-size:12px;margin-top:8px">One year down. More memories to make.</div></footer>
+<script>
+function copyAnswer(){const box=document.getElementById('answer'),status=document.getElementById('copied');if(!box.value.trim()){status.textContent=' Pehle apna answer likho :)';return;}if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(box.value).then(()=>status.textContent=' Copied!').catch(()=>fallbackCopy(box,status));}else{fallbackCopy(box,status);}}
+function fallbackCopy(box,status){box.select();try{document.execCommand('copy');status.textContent=' Copied!';}catch(e){status.textContent=' Text select ho gaya hai, copy kar lo.';}}
+</script>
+</body>
+</html>
